@@ -12,6 +12,7 @@ function calcSum(){
 function Clear (){
     document.getElementById("num1").value ="";
     document.getElementById("num2").value ="";
+    document.getElementById("num3").value ="";
     document.getElementById('answer').textContent = "anwers here:";
 
 }

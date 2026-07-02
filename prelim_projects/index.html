@@ -1,27 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="css/style.css" >
+    <link rel="stylesheet" href="css/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sum Calculator</title>
 </head>
-<body> 
-     <div class="container">
+<body>
+    <div class="container">
         <h1>Calculator</h1>
-            <div class="input group">
+
+        <div class="input-group">
             <label>Enter First Number</label>
             <input type="text" id="num1"/>
-        </div class="input group">
-        <label>Enter Second Number</label>
-        <input type="text" id="num2"/>
-         <div class="input group"> 
-            <button onClick="calcSum()">Calculate Sum</button>
-            <button onClick="Clear()">Clear</button>
         </div>
-        <p id="answer">Anwer here</p>
-    </div>
-    <script src="js\scripts.js"></script>
 
+        <div class="input-group">
+            <label>Enter Second Number</label>
+            <input type="text" id="num2"/>
+        </div>
+
+        <div class="input-group">
+            <label>Enter Third Number</label>
+            <input type="text" id="num3"/>
+        </div>
+
+        <div class="input-group">
+            <button onclick="calcSum()">Calculate Sum</button>
+            <button onclick="clearFields()">Clear</button>
+        </div>
+
+        <p id="answer">Answer here</p>
+    </div>
+
+    <script src="js/scripts.js"></script>
 </body>
 </html>
